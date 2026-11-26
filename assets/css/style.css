@@ -442,6 +442,14 @@ ul.publications li {
   color: #d95a11;
   border-bottom: 1px solid #d95a11;
 }
+.resources-section .app-disclaimer {
+  position: relative;
+  z-index: 1;
+  margin: 0.2em 0 0.4em;
+  color: #5c6b7a;
+  font-size: 0.95em;
+  line-height: 1.5;
+}
 .resource-img {
   text-align: center;
   margin-top: 2.5em;
